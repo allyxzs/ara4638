@@ -1,0 +1,33 @@
+{
+ "n": 4638,
+ "name": "Basic Electronics Guide",
+ "function": "Interactive basic electronics guide with educational guidance, myths and truths and FAQs",
+ "palette": "#56cfe1",
+ "layout": "rail",
+ "port": 46380,
+ "defaults": [
+  26.0,
+  6.5,
+  1.0,
+  8.0
+ ],
+ "result": [
+  19.5,
+  2.44,
+  14.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (electronics lessons)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M16 60 h22 l8 -24 14 48 10 -24 h34\" fill=\"none\" stroke=\"#56cfe1\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"60\" r=\"5\" fill=\"#56cfe1\"/><circle cx=\"104\" cy=\"60\" r=\"5\" fill=\"#56cfe1\"/></svg>"
+}
